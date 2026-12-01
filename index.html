@@ -4,7 +4,11 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="description" content="Portfolio of Sivasankari Natarajan - Final-year B.Tech Information Technology student, aspiring Software Developer and UI/UX Designer." />
+  <meta name="theme-color" content="#0a0e27" />
   <title>Sivasankari Natarajan | Software Developer &amp; UI/UX Designer</title>
+
+  <!-- Marks that JavaScript is available (so reveal animations only run when they can finish) -->
+  <script>document.documentElement.classList.add("js");</script>
 
   <!-- Free Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -19,15 +23,18 @@
 </head>
 <body>
 
+  <!-- Scroll progress bar -->
+  <div class="scroll-progress" id="scrollProgress"></div>
+
   <!-- ================= NAVIGATION BAR ================= -->
-  <header class="header">
+  <header class="header" id="header">
     <nav class="navbar container">
       <a href="#home" class="logo">
         <span class="logo-mark">SN</span>
         <span class="logo-text">Sivasankari</span>
       </a>
 
-      <!-- Mobile menu toggle (works with CSS only) -->
+      <!-- Mobile menu toggle -->
       <input type="checkbox" id="nav-toggle" class="nav-toggle" />
       <label for="nav-toggle" class="hamburger" aria-label="Toggle navigation menu">
         <span></span>
@@ -36,11 +43,11 @@
       </label>
 
       <ul class="nav-links">
-        <li><a href="#home">Home</a></li>
-        <li><a href="#about">About</a></li>
-        <li><a href="#skills">Skills</a></li>
-        <li><a href="#projects">Projects</a></li>
-        <li><a href="#contact">Contact</a></li>
+        <li><a href="#home" class="nav-link">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
       </ul>
     </nav>
   </header>
@@ -49,13 +56,15 @@
 
     <!-- ================= HERO SECTION ================= -->
     <section id="home" class="hero">
+      <div class="hero-grid-bg"></div>
       <div class="hero-glow hero-glow-one"></div>
       <div class="hero-glow hero-glow-two"></div>
+      <div class="hero-glow hero-glow-three"></div>
 
-      <div class="container hero-grid">
+      <div class="container hero-layout">
         <div class="hero-content">
           <span class="badge">
-            <i class="fa-solid fa-graduation-cap"></i>
+            <span class="badge-dot"></span>
             Final-Year B.Tech IT Student
           </span>
 
@@ -63,12 +72,13 @@
             Hi, I'm <span class="gradient-text">Sivasankari Natarajan</span>
           </h1>
 
-          <p class="hero-role">Aspiring Software Developer &amp; UI/UX Designer</p>
+          <p class="hero-role">
+            Aspiring <span class="typed-text" id="typed">Software Developer</span><span class="cursor"></span>
+          </p>
 
           <p class="hero-text">
-            I'm a final-year Information Technology student who enjoys turning ideas
-            into clean, functional and user-friendly digital experiences. I'm
-            looking for opportunities to learn, build and grow as a developer and designer.
+            I turn ideas into clean, functional and user-friendly digital experiences.
+            I'm looking for opportunities to learn, build and grow as a developer and designer.
           </p>
 
           <div class="hero-buttons">
@@ -79,31 +89,78 @@
               <i class="fa-brands fa-github"></i> GitHub
             </a>
           </div>
+
+          <!-- Quick facts (all taken from your real details) -->
+          <div class="hero-stats">
+            <div class="stat">
+              <strong>Final Year</strong>
+              <span>B.Tech IT</span>
+            </div>
+            <div class="stat">
+              <strong>7</strong>
+              <span>Skills &amp; Tools</span>
+            </div>
+            <div class="stat">
+              <strong>2</strong>
+              <span>Career Focus Areas</span>
+            </div>
+          </div>
         </div>
 
         <div class="hero-visual">
           <!-- To use a photo later, replace the .avatar-initials div with:
                <img src="your-photo.jpg" alt="Sivasankari Natarajan" class="avatar-img" /> -->
+          <div class="orbit orbit-one"></div>
+          <div class="orbit orbit-two"></div>
           <div class="avatar-ring">
             <div class="avatar-initials">SN</div>
           </div>
           <div class="floating-chip chip-one"><i class="fa-solid fa-code"></i> Developer</div>
           <div class="floating-chip chip-two"><i class="fa-solid fa-pen-ruler"></i> Designer</div>
+          <div class="floating-chip chip-three"><i class="fa-solid fa-graduation-cap"></i> Student</div>
         </div>
       </div>
+
+      <a href="#about" class="scroll-hint" aria-label="Scroll to About section">
+        <span class="scroll-mouse"><span class="scroll-wheel"></span></span>
+      </a>
     </section>
+
+    <!-- ================= SKILLS RIBBON ================= -->
+    <div class="ribbon" aria-hidden="true">
+      <div class="ribbon-track">
+        <div class="ribbon-set">
+          <span><i class="fa-brands fa-java"></i> Java</span>
+          <span><i class="fa-brands fa-python"></i> Python</span>
+          <span><i class="fa-brands fa-html5"></i> HTML</span>
+          <span><i class="fa-brands fa-css3-alt"></i> CSS</span>
+          <span><i class="fa-solid fa-database"></i> MySQL</span>
+          <span><i class="fa-brands fa-figma"></i> Figma</span>
+          <span><i class="fa-solid fa-pen-ruler"></i> UI/UX Design</span>
+        </div>
+        <div class="ribbon-set">
+          <span><i class="fa-brands fa-java"></i> Java</span>
+          <span><i class="fa-brands fa-python"></i> Python</span>
+          <span><i class="fa-brands fa-html5"></i> HTML</span>
+          <span><i class="fa-brands fa-css3-alt"></i> CSS</span>
+          <span><i class="fa-solid fa-database"></i> MySQL</span>
+          <span><i class="fa-brands fa-figma"></i> Figma</span>
+          <span><i class="fa-solid fa-pen-ruler"></i> UI/UX Design</span>
+        </div>
+      </div>
+    </div>
 
     <!-- ================= ABOUT SECTION ================= -->
     <section id="about" class="section">
       <div class="container">
-        <div class="section-heading">
+        <div class="section-heading reveal">
           <span class="section-label">About Me</span>
-          <h2 class="section-title">Get to know me</h2>
+          <h2 class="section-title">Get to know <span class="gradient-text">me</span></h2>
           <p class="section-subtitle">A little about my background and what I'm aiming for.</p>
         </div>
 
         <div class="about-grid">
-          <div class="about-text">
+          <div class="about-text reveal">
             <p>
               I'm <strong>Sivasankari Natarajan</strong>, a final-year B.Tech student in
               <strong>Information Technology</strong> at the University College of Engineering,
@@ -122,7 +179,7 @@
           </div>
 
           <div class="about-cards">
-            <div class="info-card">
+            <div class="info-card spotlight reveal">
               <div class="info-icon"><i class="fa-solid fa-graduation-cap"></i></div>
               <div>
                 <h3>Education</h3>
@@ -130,7 +187,7 @@
               </div>
             </div>
 
-            <div class="info-card">
+            <div class="info-card spotlight reveal">
               <div class="info-icon"><i class="fa-solid fa-building-columns"></i></div>
               <div>
                 <h3>College</h3>
@@ -138,7 +195,7 @@
               </div>
             </div>
 
-            <div class="info-card">
+            <div class="info-card spotlight reveal">
               <div class="info-icon"><i class="fa-solid fa-bullseye"></i></div>
               <div>
                 <h3>Career Goal</h3>
@@ -153,50 +210,50 @@
     <!-- ================= SKILLS SECTION ================= -->
     <section id="skills" class="section section-alt">
       <div class="container">
-        <div class="section-heading">
+        <div class="section-heading reveal">
           <span class="section-label">Skills</span>
-          <h2 class="section-title">Technical skills</h2>
+          <h2 class="section-title">Technical <span class="gradient-text">skills</span></h2>
           <p class="section-subtitle">The languages and tools I work with.</p>
         </div>
 
         <div class="skills-grid">
-          <div class="skill-card">
+          <div class="skill-card spotlight reveal">
             <div class="skill-icon"><i class="fa-brands fa-java"></i></div>
             <h3>Java</h3>
             <p>Programming</p>
           </div>
 
-          <div class="skill-card">
+          <div class="skill-card spotlight reveal">
             <div class="skill-icon"><i class="fa-brands fa-python"></i></div>
             <h3>Python</h3>
             <p>Programming</p>
           </div>
 
-          <div class="skill-card">
+          <div class="skill-card spotlight reveal">
             <div class="skill-icon"><i class="fa-brands fa-html5"></i></div>
             <h3>HTML</h3>
             <p>Web Development</p>
           </div>
 
-          <div class="skill-card">
+          <div class="skill-card spotlight reveal">
             <div class="skill-icon"><i class="fa-brands fa-css3-alt"></i></div>
             <h3>CSS</h3>
             <p>Web Styling</p>
           </div>
 
-          <div class="skill-card">
+          <div class="skill-card spotlight reveal">
             <div class="skill-icon"><i class="fa-solid fa-database"></i></div>
             <h3>MySQL</h3>
             <p>Database</p>
           </div>
 
-          <div class="skill-card">
+          <div class="skill-card spotlight reveal">
             <div class="skill-icon"><i class="fa-brands fa-figma"></i></div>
             <h3>Figma</h3>
             <p>Design Tool</p>
           </div>
 
-          <div class="skill-card">
+          <div class="skill-card spotlight reveal">
             <div class="skill-icon"><i class="fa-solid fa-pen-ruler"></i></div>
             <h3>UI/UX Design</h3>
             <p>Design</p>
@@ -208,16 +265,16 @@
     <!-- ================= PROJECTS SECTION ================= -->
     <section id="projects" class="section">
       <div class="container">
-        <div class="section-heading">
+        <div class="section-heading reveal">
           <span class="section-label">Projects</span>
-          <h2 class="section-title">My work</h2>
+          <h2 class="section-title">My <span class="gradient-text">work</span></h2>
           <p class="section-subtitle">Browse my code and projects on GitHub.</p>
         </div>
 
         <div class="projects-grid">
 
           <!-- Card 1: Real link to your GitHub -->
-          <article class="project-card">
+          <article class="project-card reveal">
             <div class="project-thumb">
               <i class="fa-brands fa-github"></i>
             </div>
@@ -234,7 +291,7 @@
 
           <!-- Card 2: Placeholder. Replace the title, text and link with your real project.
                To use it, remove the class "project-card-soon" from the article tag. -->
-          <article class="project-card project-card-soon">
+          <article class="project-card project-card-soon reveal">
             <div class="project-thumb">
               <i class="fa-solid fa-laptop-code"></i>
             </div>
@@ -246,7 +303,7 @@
           </article>
 
           <!-- Card 3: Placeholder. Replace the same way as Card 2. -->
-          <article class="project-card project-card-soon">
+          <article class="project-card project-card-soon reveal">
             <div class="project-thumb">
               <i class="fa-solid fa-palette"></i>
             </div>
@@ -264,9 +321,9 @@
     <!-- ================= CONTACT SECTION ================= -->
     <section id="contact" class="section section-alt">
       <div class="container">
-        <div class="contact-card">
+        <div class="contact-card reveal">
           <span class="section-label">Contact</span>
-          <h2 class="section-title">Let's connect</h2>
+          <h2 class="section-title">Let's <span class="gradient-text">connect</span></h2>
           <p class="contact-text">
             I'm open to internship and job opportunities in software development and
             UI/UX design. Feel free to check out my work and reach out through GitHub.
@@ -283,21 +340,146 @@
 
   <!-- ================= FOOTER ================= -->
   <footer class="footer">
-    <div class="container footer-inner">
-      <p>&copy; 2026 Sivasankari Natarajan. All rights reserved.</p>
-      <a href="https://github.com/au810023205702" target="_blank" rel="noopener noreferrer" class="footer-link" aria-label="GitHub profile">
-        <i class="fa-brands fa-github"></i>
-      </a>
+    <div class="container">
+      <div class="footer-top">
+        <a href="#home" class="logo">
+          <span class="logo-mark">SN</span>
+          <span class="logo-text">Sivasankari Natarajan</span>
+        </a>
+
+        <ul class="footer-nav">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+
+        <a href="https://github.com/au810023205702" target="_blank" rel="noopener noreferrer" class="footer-link" aria-label="GitHub profile">
+          <i class="fa-brands fa-github"></i>
+        </a>
+      </div>
+      <p class="footer-copy">&copy; 2026 Sivasankari Natarajan. All rights reserved.</p>
     </div>
   </footer>
 
-  <!-- Closes the mobile menu after a link is tapped -->
+  <!-- Back to top button -->
+  <a href="#home" class="back-to-top" id="backToTop" aria-label="Back to top">
+    <i class="fa-solid fa-arrow-up"></i>
+  </a>
+
+  <!-- ================= JAVASCRIPT (small helpers, all optional) ================= -->
   <script>
+    // 1. Close the mobile menu after a link is tapped
     document.querySelectorAll(".nav-links a").forEach(function (link) {
       link.addEventListener("click", function () {
         document.getElementById("nav-toggle").checked = false;
       });
     });
+
+    // 2. Header style, scroll progress bar and back-to-top button
+    var header = document.getElementById("header");
+    var progress = document.getElementById("scrollProgress");
+    var backToTop = document.getElementById("backToTop");
+
+    function onScroll() {
+      var scrollTop = window.scrollY || document.documentElement.scrollTop;
+      var height = document.documentElement.scrollHeight - window.innerHeight;
+      var percent = height > 0 ? (scrollTop / height) * 100 : 0;
+
+      progress.style.width = percent + "%";
+      header.classList.toggle("scrolled", scrollTop > 20);
+      backToTop.classList.toggle("show", scrollTop > 500);
+    }
+    window.addEventListener("scroll", onScroll, { passive: true });
+    onScroll();
+
+    // 3. Highlight the nav link of the section currently on screen
+    var sections = document.querySelectorAll("main section[id]");
+    var navLinks = document.querySelectorAll(".nav-link");
+
+    function setActiveLink() {
+      var position = window.scrollY + 140;
+      var current = "home";
+
+      sections.forEach(function (section) {
+        if (position >= section.offsetTop) {
+          current = section.id;
+        }
+      });
+
+      navLinks.forEach(function (link) {
+        link.classList.toggle("active", link.getAttribute("href") === "#" + current);
+      });
+    }
+    window.addEventListener("scroll", setActiveLink, { passive: true });
+    setActiveLink();
+
+    // 4. Fade-in animation when elements scroll into view
+    var revealItems = document.querySelectorAll(".reveal");
+
+    if ("IntersectionObserver" in window) {
+      var observer = new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("visible");
+            observer.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.12 });
+
+      revealItems.forEach(function (item, index) {
+        // Small stagger so groups of cards appear one after another
+        item.style.transitionDelay = (index % 4) * 80 + "ms";
+        observer.observe(item);
+      });
+    } else {
+      revealItems.forEach(function (item) { item.classList.add("visible"); });
+    }
+
+    // 5. Glow that follows the mouse on cards
+    document.querySelectorAll(".spotlight").forEach(function (card) {
+      card.addEventListener("mousemove", function (e) {
+        var rect = card.getBoundingClientRect();
+        card.style.setProperty("--mx", e.clientX - rect.left + "px");
+        card.style.setProperty("--my", e.clientY - rect.top + "px");
+      });
+    });
+
+    // 6. Typing effect in the hero
+    var typedEl = document.getElementById("typed");
+    var words = ["Software Developer", "UI/UX Designer", "B.Tech IT Student"];
+    var wordIndex = 0;
+    var charIndex = words[0].length;
+    var deleting = true;
+    var reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+    function type() {
+      var word = words[wordIndex];
+
+      if (deleting) {
+        charIndex--;
+      } else {
+        charIndex++;
+      }
+      typedEl.textContent = word.substring(0, charIndex);
+
+      var delay = deleting ? 45 : 90;
+
+      if (!deleting && charIndex === word.length) {
+        deleting = true;
+        delay = 1600;
+      } else if (deleting && charIndex === 0) {
+        deleting = false;
+        wordIndex = (wordIndex + 1) % words.length;
+        delay = 350;
+      }
+      setTimeout(type, delay);
+    }
+
+    if (!reduceMotion) {
+      setTimeout(type, 2000);
+    }
   </script>
 
 </body>
