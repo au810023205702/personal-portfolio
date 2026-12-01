@@ -1,134 +1,304 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Portfolio of Sivasankari Natarajan - Final-year B.Tech Information Technology student, aspiring Software Developer and UI/UX Designer." />
+  <title>Sivasankari Natarajan | Software Developer &amp; UI/UX Designer</title>
 
-    <meta name="description" content="Sivasankari Natarajan - IT Student and Aspiring Software Developer Portfolio">
+  <!-- Free Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Sora:wght@500;600;700;800&display=swap" rel="stylesheet" />
 
-    <title>Sivasankari N | Portfolio</title>
+  <!-- Free Font Awesome icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
 
-    <link rel="stylesheet" href="style.css">
+  <!-- Your stylesheet -->
+  <link rel="stylesheet" href="style.css" />
 </head>
-
 <body>
 
-    <!-- Navigation -->
-    <header>
-        <nav>
-            <h2 class="logo">Sivasankari.N</h2>
+  <!-- ================= NAVIGATION BAR ================= -->
+  <header class="header">
+    <nav class="navbar container">
+      <a href="#home" class="logo">
+        <span class="logo-mark">SN</span>
+        <span class="logo-text">Sivasankari</span>
+      </a>
 
-            <ul>
-                <li><a href="#home">Home</a></li>
-                <li><a href="#about">About</a></li>
-                <li><a href="#skills">Skills</a></li>
-                <li><a href="#projects">Projects</a></li>
-                <li><a href="#contact">Contact</a></li>
-            </ul>
-        </nav>
-    </header>
+      <!-- Mobile menu toggle (works with CSS only) -->
+      <input type="checkbox" id="nav-toggle" class="nav-toggle" />
+      <label for="nav-toggle" class="hamburger" aria-label="Toggle navigation menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </label>
 
-    <!-- Home Section -->
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ================= HERO SECTION ================= -->
     <section id="home" class="hero">
-        <div>
-            <h3>Hello, I'm</h3>
+      <div class="hero-glow hero-glow-one"></div>
+      <div class="hero-glow hero-glow-two"></div>
 
-            <h1>Sivasankari Natarajan</h1>
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <span class="badge">
+            <i class="fa-solid fa-graduation-cap"></i>
+            Final-Year B.Tech IT Student
+          </span>
 
-            <h2>IT Student | Aspiring Software Developer</h2>
+          <h1 class="hero-title">
+            Hi, I'm <span class="gradient-text">Sivasankari Natarajan</span>
+          </h1>
 
-            <p>
-                Passionate about technology, software development,
-                web development and creating useful digital experiences.
-                I enjoy learning new technologies and building creative solutions.
-            </p>
+          <p class="hero-role">Aspiring Software Developer &amp; UI/UX Designer</p>
 
-            <a href="#about" class="btn">Explore More</a>
-        </div>
-    </section>
+          <p class="hero-text">
+            I'm a final-year Information Technology student who enjoys turning ideas
+            into clean, functional and user-friendly digital experiences. I'm
+            looking for opportunities to learn, build and grow as a developer and designer.
+          </p>
 
-    <!-- About Section -->
-    <section id="about">
-        <h2>About Me</h2>
-
-        <p>
-            I am a final-year B.Tech Information Technology student
-            at Anna University, University College of Engineering,
-            BIT Campus, Tiruchirappalli.
-
-            I am interested in software development, UI/UX design
-            and web technologies. I have basic knowledge of Java,
-            Python, HTML, CSS and MySQL.
-
-            I am passionate about improving my technical skills
-            and gaining practical experience through real-world projects.
-        </p>
-    </section>
-
-    <!-- Skills Section -->
-    <section id="skills">
-        <h2>My Skills</h2>
-
-        <div class="skills-list">
-            <span>☕ Java</span>
-            <span>🐍 Python</span>
-            <span>🌐 HTML</span>
-            <span>🎨 CSS</span>
-            <span>🗄️ MySQL</span>
-            <span>✏️ Figma</span>
-            <span>💜 UI/UX Design</span>
-        </div>
-    </section>
-
-    <!-- Projects Section -->
-    <section id="projects">
-        <h2>My Projects</h2>
-
-        <div class="project-card">
-            <h3>🌐 Personal Portfolio Website</h3>
-
-            <p>
-                Designed and developed a responsive personal portfolio
-                website using HTML and CSS to showcase my profile,
-                technical skills and projects.
-            </p>
-        </div>
-
-        <div class="project-card">
-            <h3>💻 More Projects Coming Soon</h3>
-
-            <p>
-                I am continuously learning new technologies
-                and working towards developing more practical
-                software development projects.
-            </p>
-        </div>
-    </section>
-
-    <!-- Contact Section -->
-    <section id="contact">
-        <h2>Contact Me</h2>
-
-        <p>
-            Thank you for visiting my portfolio!
-            Let's connect and share ideas.
-        </p>
-
-        <p>
-            GitHub:
-            <a href="https://github.com/au810023205702"
-               target="_blank"
-               rel="noopener noreferrer">
-                My GitHub Profile
+          <div class="hero-buttons">
+            <a href="#projects" class="btn btn-primary">
+              View Projects <i class="fa-solid fa-arrow-right"></i>
             </a>
-        </p>
+            <a href="https://github.com/au810023205702" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+              <i class="fa-brands fa-github"></i> GitHub
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <!-- To use a photo later, replace the .avatar-initials div with:
+               <img src="your-photo.jpg" alt="Sivasankari Natarajan" class="avatar-img" /> -->
+          <div class="avatar-ring">
+            <div class="avatar-initials">SN</div>
+          </div>
+          <div class="floating-chip chip-one"><i class="fa-solid fa-code"></i> Developer</div>
+          <div class="floating-chip chip-two"><i class="fa-solid fa-pen-ruler"></i> Designer</div>
+        </div>
+      </div>
     </section>
 
-    <!-- Footer -->
-    <footer>
-        <p>© 2026 Sivasankari Natarajan. All Rights Reserved.</p>
-    </footer>
+    <!-- ================= ABOUT SECTION ================= -->
+    <section id="about" class="section">
+      <div class="container">
+        <div class="section-heading">
+          <span class="section-label">About Me</span>
+          <h2 class="section-title">Get to know me</h2>
+          <p class="section-subtitle">A little about my background and what I'm aiming for.</p>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-text">
+            <p>
+              I'm <strong>Sivasankari Natarajan</strong>, a final-year B.Tech student in
+              <strong>Information Technology</strong> at the University College of Engineering,
+              BIT Campus, Anna University, Tiruchirappalli.
+            </p>
+            <p>
+              My goal is to build a career as a <strong>Software Developer</strong> and
+              <strong>UI/UX Designer</strong>. I enjoy combining logical problem solving with
+              thoughtful design, so the things I create work well and look good too.
+            </p>
+            <p>
+              I'm actively looking to apply my skills in Java, Python, web technologies,
+              databases and design tools in internship and entry-level opportunities.
+            </p>
+            <a href="#contact" class="btn btn-primary">Let's Connect <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+
+          <div class="about-cards">
+            <div class="info-card">
+              <div class="info-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+              <div>
+                <h3>Education</h3>
+                <p>B.Tech, Information Technology (Final Year)</p>
+              </div>
+            </div>
+
+            <div class="info-card">
+              <div class="info-icon"><i class="fa-solid fa-building-columns"></i></div>
+              <div>
+                <h3>College</h3>
+                <p>University College of Engineering, BIT Campus, Anna University, Tiruchirappalli</p>
+              </div>
+            </div>
+
+            <div class="info-card">
+              <div class="info-icon"><i class="fa-solid fa-bullseye"></i></div>
+              <div>
+                <h3>Career Goal</h3>
+                <p>Software Developer &amp; UI/UX Designer</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SKILLS SECTION ================= -->
+    <section id="skills" class="section section-alt">
+      <div class="container">
+        <div class="section-heading">
+          <span class="section-label">Skills</span>
+          <h2 class="section-title">Technical skills</h2>
+          <p class="section-subtitle">The languages and tools I work with.</p>
+        </div>
+
+        <div class="skills-grid">
+          <div class="skill-card">
+            <div class="skill-icon"><i class="fa-brands fa-java"></i></div>
+            <h3>Java</h3>
+            <p>Programming</p>
+          </div>
+
+          <div class="skill-card">
+            <div class="skill-icon"><i class="fa-brands fa-python"></i></div>
+            <h3>Python</h3>
+            <p>Programming</p>
+          </div>
+
+          <div class="skill-card">
+            <div class="skill-icon"><i class="fa-brands fa-html5"></i></div>
+            <h3>HTML</h3>
+            <p>Web Development</p>
+          </div>
+
+          <div class="skill-card">
+            <div class="skill-icon"><i class="fa-brands fa-css3-alt"></i></div>
+            <h3>CSS</h3>
+            <p>Web Styling</p>
+          </div>
+
+          <div class="skill-card">
+            <div class="skill-icon"><i class="fa-solid fa-database"></i></div>
+            <h3>MySQL</h3>
+            <p>Database</p>
+          </div>
+
+          <div class="skill-card">
+            <div class="skill-icon"><i class="fa-brands fa-figma"></i></div>
+            <h3>Figma</h3>
+            <p>Design Tool</p>
+          </div>
+
+          <div class="skill-card">
+            <div class="skill-icon"><i class="fa-solid fa-pen-ruler"></i></div>
+            <h3>UI/UX Design</h3>
+            <p>Design</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= PROJECTS SECTION ================= -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-heading">
+          <span class="section-label">Projects</span>
+          <h2 class="section-title">My work</h2>
+          <p class="section-subtitle">Browse my code and projects on GitHub.</p>
+        </div>
+
+        <div class="projects-grid">
+
+          <!-- Card 1: Real link to your GitHub -->
+          <article class="project-card">
+            <div class="project-thumb">
+              <i class="fa-brands fa-github"></i>
+            </div>
+            <div class="project-body">
+              <h3>GitHub Repositories</h3>
+              <p>
+                Explore my repositories and see the code I've been writing and learning from.
+              </p>
+              <a href="https://github.com/au810023205702" target="_blank" rel="noopener noreferrer" class="project-link">
+                Visit GitHub <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              </a>
+            </div>
+          </article>
+
+          <!-- Card 2: Placeholder. Replace the title, text and link with your real project.
+               To use it, remove the class "project-card-soon" from the article tag. -->
+          <article class="project-card project-card-soon">
+            <div class="project-thumb">
+              <i class="fa-solid fa-laptop-code"></i>
+            </div>
+            <div class="project-body">
+              <h3>New Project</h3>
+              <p>A new project will be added here soon.</p>
+              <span class="project-tag">Coming soon</span>
+            </div>
+          </article>
+
+          <!-- Card 3: Placeholder. Replace the same way as Card 2. -->
+          <article class="project-card project-card-soon">
+            <div class="project-thumb">
+              <i class="fa-solid fa-palette"></i>
+            </div>
+            <div class="project-body">
+              <h3>New Design Work</h3>
+              <p>A new UI/UX design case study will be added here soon.</p>
+              <span class="project-tag">Coming soon</span>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CONTACT SECTION ================= -->
+    <section id="contact" class="section section-alt">
+      <div class="container">
+        <div class="contact-card">
+          <span class="section-label">Contact</span>
+          <h2 class="section-title">Let's connect</h2>
+          <p class="contact-text">
+            I'm open to internship and job opportunities in software development and
+            UI/UX design. Feel free to check out my work and reach out through GitHub.
+          </p>
+
+          <a href="https://github.com/au810023205702" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-large">
+            <i class="fa-brands fa-github"></i> github.com/au810023205702
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>&copy; 2026 Sivasankari Natarajan. All rights reserved.</p>
+      <a href="https://github.com/au810023205702" target="_blank" rel="noopener noreferrer" class="footer-link" aria-label="GitHub profile">
+        <i class="fa-brands fa-github"></i>
+      </a>
+    </div>
+  </footer>
+
+  <!-- Closes the mobile menu after a link is tapped -->
+  <script>
+    document.querySelectorAll(".nav-links a").forEach(function (link) {
+      link.addEventListener("click", function () {
+        document.getElementById("nav-toggle").checked = false;
+      });
+    });
+  </script>
 
 </body>
 </html>
